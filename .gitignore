@@ -1,0 +1,54 @@
+# ========================
+# Git ignore for PHP / Composer web project
+# ========================
+
+# Composer vendor directory (dependencies). Usually ignored and installed via composer on deploy.
+vendor/
+
+# If you prefer to commit vendor/ for deployment, remove the line above and commit composer.lock instead.
+
+# Environment files (contain secrets)
+.env
+.env.*
+
+# Composer PHAR
+composer.phar
+
+# Composer cache and PHPUnit cache
+.phpunit.result.cache
+
+# Logs, caches, and temporary files
+logs/
+cache/
+tmp/
+var/
+
+# Uploads and user-generated content (do not track large files)
+uploads/
+storage/
+
+# Node / front-end
+node_modules/
+npm-debug.log*
+yarn-error.log
+
+# Build / distribution folders
+dist/
+build/
+public/build/
+
+# IDEs and editors
+.idea/
+.vscode/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows specific
+ehthumbs.db
+Desktop.ini
+
+# Misc
+*.log

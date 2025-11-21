@@ -1,0 +1,13 @@
+{
+    "name": "christine/salecodb",
+    "description": "SaleCoDB project",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Data\\": "Data/",
+            "Repositories\\": "Repositories/",
+            "Interfaces\\": "Interfaces/"
+        }
+    }
+}
