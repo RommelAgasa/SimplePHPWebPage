@@ -46,3 +46,4 @@ For reproducible installs, keep `composer.lock` tracked in application repositor
 ## Notes
 - If the project requires a database, update `Data/Database.php` with local credentials (don’t commit secrets — use `.env` or environment variables).
 - If you want, I can also add a minimal CONTRIBUTING or LICENSE file, or commit these changes to your git repo.
+"# product-management-app" 
